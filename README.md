@@ -21,9 +21,3 @@ Das Projekt ist in Entwicklung.
 | Mittel | 5 |
 | Schwer | 3 |
 
-## Optionale Erweiterungen
-
-- Nach einer Runde direkt noch einmal spielen
-- Die Zeit bis zum richtigen Tipp messen
-- Zusätzliche Hinweise anzeigen
-- Die wenigsten benötigten Versuche pro Schwierigkeitsgrad speichern
