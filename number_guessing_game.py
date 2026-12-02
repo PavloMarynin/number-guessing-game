@@ -43,7 +43,9 @@ while True:
             if 1 <= geratene_zahl <= 100:
                 break
             print("Bitte gib eine Zahl von 1 bis 100")
-
+            
+                        
+                        
         if geratene_zahl == geheime_zahl:
             print("Du hast gewonnen!Verbrauchte Versuche : %d" % versuch)
             dauer = perf_counter() - startzeit
@@ -55,11 +57,29 @@ while True:
 
         elif geratene_zahl > geheime_zahl and versuch < versuche:
             print("Deine angegebene Zahl ist grösser , als die geheime Zahl")
-        elif versuch == 2:
-            print("Hinweis:")
+        
+        if auswahl == "1" and versuch == 5:
+            if geheime_zahl % 2 == 0:
+                print("Extra-Hinweis: Gesuchte Zahl ist gerade")
+            else:
+                print("Extra-Hinweis: Gesuchte Zahl ist ungerade")
+                   
+        elif auswahl == "2" and versuch == 3:
+            if geheime_zahl % 2 == 0:
+                print("Extra-Hinweis: Gesuchte Zahl ist gerade")
+            else:
+                print("Extra-Hinweis: Gesuchte Zahl ist ungerade")
+                
+
+        elif auswahl == "3" and versuch == 2:
+            if geheime_zahl % 2 == 0:
+                print("Extra-Hinweis: Gesuchte Zahl ist gerade")
+            else:
+                print("Extra-Hinweis: Gesuchte Zahl ist ungerade")
+    
 
     else:
-        print("Leider hast du verloren , die geheime Zahl ist :\n", geheime_zahl)
+        print("Leider hast du verloren , die geheime Zahl ist :", geheime_zahl)
         
         
     while True:
