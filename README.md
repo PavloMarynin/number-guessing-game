@@ -16,9 +16,8 @@ python3 number_guessing_game.py
 
 1. Das Spiel begrüßt dich und zeigt die Regeln an.
 2. Du wählst einen Schwierigkeitsgrad und gibst eine ganze Zahl zwischen 1 und 100 ein. Bei einer ungültigen Eingabe kannst du erneut tippen. Gezählt werden nur gültige Tipps.
-3. Bei einem falschen Tipp erfährst du, ob die gesuchte Zahl höher oder niedriger ist, solange du noch Versuche übrig hast.
-4. Bei einem richtigen Tipp zeigt das Spiel an, wie viele Versuche du gebraucht hast und wie lange die Runde gedauert hat. Die Spielzeit beginnt nach der Schwierigkeitsauswahl und wird in ganzen Sekunden angezeigt.
-5. Sind alle Versuche aufgebraucht, zeigt das Spiel die geheime Zahl an.
+3. Solange du noch Versuche übrig hast, erfährst du bei einem falschen Tipp, ob die gesuchte Zahl höher oder niedriger ist.
+4. Bei einem richtigen Tipp gewinnst du und siehst, wie viele Versuche du gebraucht hast. Sind alle Versuche aufgebraucht, zeigt das Spiel die geheime Zahl an.
 
 ## Schwierigkeitsgrade und Extra-Hinweise
 
@@ -29,6 +28,10 @@ python3 number_guessing_game.py
 | Schwer | 3 | Beim 2. Versuch |
 
 Der Extra-Hinweis verrät dir, ob die gesuchte Zahl gerade oder ungerade ist.
+
+## Zeitmessung
+
+Das Spiel misst, wie lange du brauchst, um die geheime Zahl zu erraten. Die Zeitmessung startet in jeder Runde nach der Wahl des Schwierigkeitsgrads. Sobald du richtig tippst, zeigt das Spiel deine Spielzeit in ganzen Sekunden an.
 
 ## Neue Runde
 
